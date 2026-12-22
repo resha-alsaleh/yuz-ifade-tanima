@@ -1,0 +1,20 @@
+[
+  {
+    "model": "SimpleCNN",
+    "test_accuracy": 0.5515463948249817,
+    "test_loss": 1.185715675354004,
+    "macro_f1": 0.44685547747552506,
+    "weighted_f1": 0.5360379411015063,
+    "train_time_sec": 1977.2901685237885,
+    "params": 684423
+  },
+  {
+    "model": "MobileNetV2",
+    "test_accuracy": 0.47366955876350403,
+    "test_loss": 1.3885401487350464,
+    "macro_f1": 0.4034589111484718,
+    "weighted_f1": 0.4588884974167374,
+    "train_time_sec": 1792.4782056808472,
+    "params": 2266951
+  }
+]

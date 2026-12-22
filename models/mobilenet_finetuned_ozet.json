@@ -1,0 +1,5 @@
+{
+  "model": "MobileNetV2_FineTuned",
+  "test_accuracy": 0.5125383138656616,
+  "test_loss": 1.327721118927002
+}
